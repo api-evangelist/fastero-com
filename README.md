@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fastero is an AI and data platform where people and AI agents work together on a team's data. An agent such as Claude Code, or Fastero's own, queries the data where it lives and builds dashboards, notebooks and Streamlit apps the whole team signs in to.
+Fastero is an AI and data platform where people and AI agents collaborate on a team's data. It offers tools like Claude Code, MCP, NL2SQL, and AI Studio to query databases, build dashboards, notebooks, and Streamlit apps, all behind a unified login. The platform enables agents to work with live data, providing a seamless interface for data-driven teams.
 
-**Areas:** Data platform · AI agents · Analytics · Streamlit hosting · Security · Integrations
+**Areas:** Company · AI · Data Platform · Agents · Dashboard · Streamlit
 
 ## Fastero on APIs.io
 
 Everything profiled for Fastero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fastero-com/](https://apis.io/providers/fastero-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Fastero MCP API](https://apis.io/apis/fastero-com/fastero-mcp-api/) — API for Fastero's MCP platform as described on the product page.
 
 ### Published properties
 
@@ -93,7 +97,9 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://fastero.com/)
+- [Documentation](https://fastero.com/product/mcp-server)
 - [Pricing](https://fastero.com/pricing)
+- [Sign up](https://app.fastero.com/signup?fresh=1)
 - [Blog](https://fastero.com/blog)
 - [Security](https://fastero.com/platform/govern-operate/security)
 - [Terms of service](https://fastero.com/legal/terms-of-service)
@@ -101,16 +107,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 19.3** — emerging · rubric 0.27.0 · scored 2026-11-07
+**Kin Score 22.7** — emerging · rubric 0.27.0 · scored 2026-11-08
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 10.5 |
-| Developer ergonomics | 2.4 |
-| Access clarity | 60.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 63.7 |
 
 **Agent readiness 21.8** — agent-aware
 
@@ -139,7 +145,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fastero-com/](https://apis.io/providers/fastero-com/).
 
