@@ -64,42 +64,63 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fastero is an AI and data platform where people and AI agents collaborate on a team's data. It offers tools like Claude Code, MCP, NL2SQL, and AI Studio to query databases, build dashboards, notebooks, and Streamlit apps, all behind a unified login. The platform enables agents to work with live data, providing a seamless interface for data-driven teams.
+Fastero is an AI and data platform where people and AI agents work together on a team's data. It connects SQL databases and warehouses, Google Sheets, Amazon S3, uploaded files, Stripe, HubSpot and Xero, and hosts dashboards, Jupyter notebooks and Streamlit apps behind an organisation login. Claude Code, claude.ai and other MCP clients connect to Fastero's first-party remote MCP server to query data and build dashboards, reports and apps.
 
-**Areas:** Company · AI · Data Platform · Agents · Dashboard · Streamlit
+**Areas:** Company · Artificial Intelligence · Data Platform · Agents · Dashboards · Streamlit
 
 ## Fastero on APIs.io
 
 Everything profiled for Fastero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fastero-com/](https://apis.io/providers/fastero-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Fastero MCP API](https://apis.io/apis/fastero-com/fastero-mcp-api/) — API for Fastero's MCP platform as described on the product page.
+- [Fastero MCP Server](https://apis.io/apis/fastero-com/fastero-mcp-api/) — Fastero's first-party remote MCP server (Streamable HTTP, registry name com.fastero/fastero). Agents authenticate with OAuth, using dynamic client…
+- [Fastero API](https://apis.io/apis/fastero-com/fastero-com-api/) — Fastero API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-27); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Fastero Com Webhooks](https://apis.io/asyncapis/fastero-com/fastero-com-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fastero API Rules](https://apis.io/rules/fastero-com/fastero-com-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fastero Com Domain Security](https://apis.io/security/fastero-com/fastero-com-domain-security/)
+- [Fastero Authentication](https://apis.io/security/fastero-com/fastero-com-authentication/)
+- [Fastero Domain Security](https://apis.io/security/fastero-com/fastero-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Fastero Scopes](https://apis.io/scopes/fastero-com/fastero-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Fastero Com Plans Pricing](https://apis.io/plans/fastero-com/fastero-com-plans-pricing/)
+- [Fastero Plans Pricing](https://apis.io/plans/fastero-com/fastero-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://fastero.com/)
-- [Documentation](https://fastero.com/product/mcp-server)
+- [Documentation](https://fastero.com/docs/connect-claude-mcp)
 - [Pricing](https://fastero.com/pricing)
 - [Sign up](https://app.fastero.com/signup?fresh=1)
+- [Changelog](https://fastero.com/changelog)
 - [Blog](https://fastero.com/blog)
 - [Security](https://fastero.com/platform/govern-operate/security)
 - [Terms of service](https://fastero.com/legal/terms-of-service)
@@ -107,25 +128,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.7** — emerging · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 21.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 63.7 |
+| Access clarity | 53.2 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 21.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -133,7 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -144,6 +165,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
 
